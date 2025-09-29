@@ -199,10 +199,9 @@ namespace KT5
             new Student("Петр", 21, 4.3)
         };
 
-            // Сортируем студентов (использует CompareTo)
+          
             Array.Sort(students);
 
-            // Выводим отсортированный список
             foreach (var student in students)
             {
                 Console.WriteLine(student);
